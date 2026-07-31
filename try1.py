@@ -37,3 +37,12 @@ num2=float(input("Enter the second number"))
 if operator == "+":
  print(f"{num1} + {num2} = {num1 + num2}")
 
+if operator == "-":
+ print(f"{num1} - {num2} = {num1 - num2}")
+
+if operator == "/":
+ print(f"{num1} / {num2} = {num1 / num2}")
+
+if operator == "*":
+ print(f"{num1} * {num2} = {num1 * num2}")
+
